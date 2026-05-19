@@ -47,7 +47,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#f4faf0] text-[#2e572d] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f4faf0] text-[#2e572d] rounded-[20px] p-6 flex flex-col justify-between h-[220px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">10 000+</h3>
@@ -69,7 +69,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#f2f7fc] text-[#2d5071] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f2f7fc] text-[#2d5071] rounded-[20px] p-6 flex flex-col justify-between h-[220px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <p className="text-sm md:text-base font-semibold leading-snug tracking-tight mb-4 opacity-90">
@@ -93,7 +93,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[20px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer transition-colors duration-300 justify-between"
+          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[20px] p-6 flex flex-col md:flex-row gap-6 h-auto md:h-[220px] cursor-pointer transition-colors duration-300 justify-between"
         >
           <div className="w-full md:w-[45%] h-56 md:h-full relative rounded-2xl overflow-hidden shrink-0">
             <img 
@@ -125,7 +125,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-2 md:col-span-2 bg-[#f4f6fa] text-[#30486c] rounded-[20px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer transition-colors duration-300 justify-between"
+          className="lg:col-span-2 md:col-span-2 bg-[#f4f6fa] text-[#30486c] rounded-[20px] p-6 flex flex-col md:flex-row gap-6 h-auto md:h-[220px] cursor-pointer transition-colors duration-300 justify-between"
         >
           <div className="w-full md:w-[45%] h-56 md:h-full relative rounded-2xl overflow-hidden shrink-0">
             <img 
@@ -157,7 +157,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#fdf5f8] text-[#6f2c46] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#fdf5f8] text-[#6f2c46] rounded-[20px] p-6 flex flex-col justify-between h-[220px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">60%</h3>
@@ -179,7 +179,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#fffdf2] text-[#594c1e] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#fffdf2] text-[#594c1e] rounded-[20px] p-6 flex flex-col justify-between h-[220px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">7 500</h3>
@@ -201,7 +201,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#f4f9fe] text-[#30486c] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f4f9fe] text-[#30486c] rounded-[20px] p-6 flex flex-col justify-between h-[220px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">3x</h3>
@@ -223,7 +223,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#f6faf1] text-[#3f5f2a] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f6faf1] text-[#3f5f2a] rounded-[20px] p-6 flex flex-col justify-between h-[220px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">Zero</h3>
@@ -246,7 +246,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[20px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer transition-colors duration-300 justify-between overflow-hidden"
+          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[20px] p-6 flex flex-col md:flex-row gap-6 h-auto md:h-[220px] cursor-pointer transition-colors duration-300 justify-between overflow-hidden"
         >
           <div className="w-full md:w-[45%] h-56 md:h-full relative rounded-2xl overflow-hidden shrink-0">
             <img 
