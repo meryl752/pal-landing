@@ -449,7 +449,7 @@ const InteractivePhone = ({ index }: { index: number }) => {
   };
 
   return (
-    <div className="relative mx-auto border-[10px] border-slate-900 bg-white rounded-[52px] shadow-2xl w-[360px] h-[560px] overflow-hidden flex flex-col select-none border-t-[14px] border-b-[14px]">
+    <div className="relative mx-auto border-[10px] border-slate-900 bg-white rounded-[52px] shadow-2xl w-[360px] h-[560px] overflow-hidden flex flex-col select-none border-t-[14px] border-b-[14px] scale-[0.7] sm:scale-[0.8] md:scale-100 origin-bottom transition-transform duration-300">
       {/* Top Speaker / Dynamic Island */}
       <div className="absolute top-3 left-1/2 -translate-x-1/2 w-24 h-5 bg-slate-900 rounded-full z-30 flex items-center justify-center">
         <div className="w-1.5 h-1.5 bg-slate-800 rounded-full ml-auto mr-3 border border-slate-900/10" />
@@ -515,7 +515,7 @@ const features = [
 const FeatureCard = ({ feature, index }: { feature: any, index: number }) => {
   return (
     <div 
-      className="sticky top-[12vh] w-full flex justify-center mb-[25vh] md:mb-[35vh]"
+      className="sticky top-[15vh] w-full flex justify-center mb-[15vh] md:mb-[20vh]"
       style={{ zIndex: index + 1 }}
     >
       <motion.div
@@ -524,74 +524,45 @@ const FeatureCard = ({ feature, index }: { feature: any, index: number }) => {
         viewport={{ once: true }}
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className={cn(
-          "relative h-auto md:h-[520px] w-full max-w-7xl rounded-[40px] flex flex-col md:grid md:grid-cols-2 shadow-none border-none overflow-hidden",
+          "relative w-full max-w-5xl rounded-[32px] flex flex-col md:flex-row md:items-center justify-between shadow-none border-none p-8 md:p-14 gap-8 text-left",
           feature.bgColor
         )}
       >
         {/* Left Side: Content */}
-        <div className="p-8 md:p-16 flex flex-col justify-center items-start space-y-6 md:space-y-8 h-full z-10">
-          <h3 className={cn("text-3xl md:text-5xl font-medium tracking-tight leading-[1.1] max-w-lg", feature.textColor)}>
+        <div className="flex-grow flex flex-col justify-center items-start space-y-4 md:space-y-6 max-w-2xl">
+          <h3 className={cn("text-3xl md:text-[42px] font-medium tracking-tight leading-[1.1]", feature.textColor)}>
             {feature.title}
           </h3>
-          <p className="text-secondary/70 leading-relaxed font-medium text-base md:text-lg max-w-md">
+          <p className="text-secondary/70 leading-relaxed font-medium text-base md:text-lg">
             {feature.description}
           </p>
-          
-          {/* ENLARGED DOWNLOAD BUTTONS */}
-          <div className="flex flex-wrap gap-4 pt-4">
-            <button 
-              className="flex items-center gap-5 bg-secondary text-white px-8 py-3.5 rounded-none font-semibold shadow-2xl shadow-secondary/20 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
-            >
-              <div className="w-6 h-6 relative brightness-0 invert">
-                <Image src="/apple-stroke-rounded.svg" alt="App Store" fill className="object-contain" />
-              </div>
-              <div className="flex flex-col items-start leading-none">
-                <span className="text-[10px] opacity-60 font-bold uppercase tracking-widest">Download on</span>
-                <span className="text-sm font-black tracking-tight">App Store</span>
-              </div>
-            </button>
-            
-            <button 
-              className="flex items-center gap-5 bg-white/70 backdrop-blur-md text-secondary border border-black/5 px-8 py-3.5 rounded-none font-semibold transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer shadow-xl shadow-black/5"
-            >
-              <div className="w-6 h-6 relative">
-                <Image src="/google-play-brands-solid-full.svg" alt="Google Play" fill className="object-contain" />
-              </div>
-              <div className="flex flex-col items-start leading-none">
-                <span className="text-[10px] opacity-60 font-bold uppercase tracking-widest">Get it on</span>
-                <span className="text-sm font-black tracking-tight">Google Play</span>
-              </div>
-            </button>
-          </div>
         </div>
 
-        {/* Right Side: Visual */}
-        <div className="relative h-[480px] md:h-full flex items-end justify-center py-8 md:py-0 overflow-hidden">
-          <div className="absolute bottom-0 w-full max-w-[500px] md:max-w-[700px] h-[135%] flex items-end justify-center pointer-events-none">
-            
-            {/* If index is 0, use the static iphone-chatgpt mockup image. Otherwise, render our gorgeous Interactive Phone simulator! */}
-            {index === 0 ? (
-              <img 
-                src={feature.image} 
-                alt="Phone Mockup" 
-                className="w-full h-full object-contain object-bottom"
-              />
-            ) : (
-              <div className="relative z-10 w-full flex items-end justify-center pb-8 md:pb-12 pointer-events-auto">
-                <InteractivePhone index={index} />
-              </div>
-            )}
-            
-            {/* QR Code Overlay - Only displayed on the first card (index === 0) */}
-            {index === 0 && (
-              <div className="absolute bottom-[8%] right-[5%] md:right-[10%] w-24 md:w-40 aspect-square bg-white p-4 md:p-6 rounded-none border border-black/[0.03] flex flex-col items-center justify-between z-20 pointer-events-auto">
-                <img src={feature.qr} alt="QR Code" className="w-full h-auto" />
-                <p className="text-[7px] md:text-[10px] font-bold text-secondary text-center mt-3 leading-tight opacity-70">
-                  Scan to download the app
-                </p>
-              </div>
-            )}
-          </div>
+        {/* Right Side: Action (Enlarged download buttons) */}
+        <div className="flex flex-row md:flex-col gap-4 shrink-0 justify-start md:justify-center flex-wrap">
+          <button 
+            className="flex items-center gap-4 bg-secondary text-white px-6 py-3 rounded-none font-semibold shadow-2xl shadow-secondary/20 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+          >
+            <div className="w-5 h-5 relative brightness-0 invert">
+              <Image src="/apple-stroke-rounded.svg" alt="App Store" fill className="object-contain" />
+            </div>
+            <div className="flex flex-col items-start leading-none text-left">
+              <span className="text-[9px] opacity-60 font-bold uppercase tracking-widest">Download on</span>
+              <span className="text-xs font-black tracking-tight">App Store</span>
+            </div>
+          </button>
+          
+          <button 
+            className="flex items-center gap-4 bg-white/70 backdrop-blur-md text-secondary border border-black/5 px-6 py-3 rounded-none font-semibold transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer shadow-xl shadow-black/5"
+          >
+            <div className="w-5 h-5 relative text-left">
+              <Image src="/google-play-brands-solid-full.svg" alt="Google Play" fill className="object-contain" />
+            </div>
+            <div className="flex flex-col items-start leading-none text-left">
+              <span className="text-[9px] opacity-60 font-bold uppercase tracking-widest">Get it on</span>
+              <span className="text-xs font-black tracking-tight">Google Play</span>
+            </div>
+          </button>
         </div>
       </motion.div>
     </div>

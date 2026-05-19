@@ -152,7 +152,7 @@ export default function SupportedCountries() {
         </div>
       </div>
 
-      <div ref={containerRef} className="relative w-full h-[350px] md:h-[450px] z-20">
+      <div ref={containerRef} className="hidden md:block relative w-full h-[450px] z-20">
         {flags.map((code, i) => (
           <div
             key={code}
@@ -170,6 +170,25 @@ export default function SupportedCountries() {
           </div>
         ))}
         <div className="absolute bottom-0 left-0 w-full h-px bg-secondary/10" />
+      </div>
+
+      {/* MOBILE FLAG GRID (STABLE, COMPACT, NO OVERLAPPING) */}
+      <div className="block md:hidden w-full px-6 pb-20 relative z-20 text-center">
+        <div className="flex flex-wrap justify-center gap-3.5 max-w-sm mx-auto">
+          {flags.slice(0, 15).map((code) => (
+            <div 
+              key={code} 
+              className="w-12 h-12 rounded-full border border-black/5 shadow-sm bg-cover bg-center shrink-0"
+              style={{
+                backgroundImage: `url(https://hatscripts.github.io/circle-flags/flags/${code}.svg)`
+              }}
+            />
+          ))}
+          <div className="w-12 h-12 rounded-full bg-slate-100 border border-black/5 flex items-center justify-center font-bold text-xs text-secondary shrink-0">
+            +{flags.length - 15}
+          </div>
+        </div>
+        <div className="w-full h-px bg-secondary/10 mt-16" />
       </div>
     </section>
   );

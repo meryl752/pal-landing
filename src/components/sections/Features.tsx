@@ -6,8 +6,8 @@ import { cn } from "@/lib/utils";
 
 const VisualContainer = ({ children, className, align = "center" }: { children: React.ReactNode, className?: string, align?: "left" | "right" | "center" }) => (
   <div className={cn(
-    "relative w-full flex items-center",
-    align === "left" ? "justify-start" : align === "right" ? "justify-end" : "justify-center",
+    "relative w-full flex items-center justify-center",
+    align === "left" ? "lg:justify-start" : align === "right" ? "lg:justify-end" : "lg:justify-center",
     className
   )}>
     {children}
@@ -90,7 +90,7 @@ export default function Features() {
 
         {/* Feature 1: Multi-country payments (Visual Left, Text Right) */}
         <div className="grid lg:grid-cols-2 gap-20 items-center mb-40">
-          <div className="order-2 lg:order-1 flex justify-start">
+          <div className="order-2 lg:order-1 flex justify-center lg:justify-start w-full">
             <VisualContainer align="left">
               <WhiteCard>
                 <div className="space-y-6">
@@ -155,7 +155,7 @@ export default function Features() {
             </motion.div>
           </div>
 
-          <div className="order-2 flex justify-end">
+          <div className="order-2 flex justify-center lg:justify-end w-full">
             <VisualContainer align="right">
               <WhiteCard>
                 <div className="space-y-8">
@@ -184,7 +184,7 @@ export default function Features() {
 
         {/* Feature 4: Diaspora transfers (Visual Left, Text Right) */}
         <div className="grid lg:grid-cols-2 gap-20 items-center">
-          <div className="order-2 lg:order-1 flex justify-start">
+          <div className="order-2 lg:order-1 flex justify-center lg:justify-start w-full">
             <VisualContainer align="left">
               <WhiteCard>
                 <div className="space-y-10">

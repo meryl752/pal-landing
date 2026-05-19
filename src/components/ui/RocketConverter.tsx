@@ -120,31 +120,31 @@ export default function RocketConverter() {
   };
 
   return (
-    <div className="w-[440px] bg-[#FDFDFD] rounded-[40px] p-2 shadow-[0_32px_64px_-16px_rgba(0,0,0,0.1)] border border-black/[0.05] relative overflow-visible">
+    <div className="w-full max-w-[400px] md:w-[440px] bg-white rounded-[32px] p-3 shadow-[0_32px_64px_-16px_rgba(0,0,0,0.06)] border border-black/[0.04] relative overflow-visible">
       
       {/* Upper Section: Sell/Send */}
-      <div className="relative bg-white border border-black/[0.1] rounded-[32px] p-8 mb-1" ref={sendRef}>
-        <label className="text-secondary/40 text-xs font-bold uppercase tracking-widest mb-4 block">You send</label>
-        <div className="flex items-center justify-between h-[60px]">
-          <div className="text-5xl font-medium text-secondary tracking-tighter w-full">
+      <div className="relative bg-slate-50/70 border border-slate-100 rounded-[24px] p-6 mb-2" ref={sendRef}>
+        <label className="text-secondary/40 text-[10px] font-black uppercase tracking-widest mb-3 block">You send</label>
+        <div className="flex items-center justify-between h-[50px]">
+          <div className="text-3xl font-black text-secondary tracking-tight w-full">
             <input 
               type="number"
               value={sendAmount}
               onChange={(e) => handleSendAmountChange(e.target.value)}
               onFocus={() => setIsSimulating(false)}
               placeholder="0"
-              className="w-full text-5xl font-medium text-secondary tracking-tighter bg-transparent outline-none border-none p-0 focus:ring-0 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+              className="w-full text-3xl font-black text-secondary tracking-tight bg-transparent outline-none border-none p-0 focus:ring-0 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
             />
           </div>
           
           {/* Custom Send Dropdown trigger */}
           <div 
             onClick={() => setSendDropdownOpen(!sendDropdownOpen)}
-            className="flex items-center gap-2 bg-black/[0.03] py-2 px-4 rounded-full cursor-pointer hover:bg-black/[0.06] transition-colors shrink-0 ml-4 border border-black/[0.03]"
+            className="flex items-center gap-2 bg-white border border-slate-200/60 py-1.5 px-3.5 rounded-full cursor-pointer hover:bg-slate-50 transition-colors shrink-0 ml-4 shadow-sm"
           >
-            <img src={sendCurrency.icon} alt={sendCurrency.code} className="w-6 h-6 rounded-full object-cover shadow-sm" />
-            <span className="font-bold text-secondary text-lg tracking-tight">{sendCurrency.code}</span>
-            <ChevronDown className="w-4 h-4 text-secondary/40 transition-transform duration-200" style={{ transform: sendDropdownOpen ? "rotate(180deg)" : "rotate(0)" }} />
+            <img src={sendCurrency.icon} alt={sendCurrency.code} className="w-5 h-5 rounded-full object-cover shadow-sm" />
+            <span className="font-black text-secondary text-sm tracking-tight">{sendCurrency.code}</span>
+            <ChevronDown className="w-3.5 h-3.5 text-secondary/40 transition-transform duration-200" style={{ transform: sendDropdownOpen ? "rotate(180deg)" : "rotate(0)" }} />
           </div>
 
           {/* Send Dropdown overlay */}
@@ -154,7 +154,7 @@ export default function RocketConverter() {
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 10 }}
-                className="absolute right-8 top-[90px] w-64 bg-white/95 backdrop-blur-md border border-black/[0.08] shadow-2xl rounded-2xl z-50 p-2 space-y-1"
+                className="absolute right-6 top-[75px] w-64 bg-white/95 backdrop-blur-md border border-black/[0.08] shadow-2xl rounded-2xl z-50 p-2 space-y-1"
               >
                 {sendCurrencies.map((curr) => (
                   <div 
@@ -179,125 +179,83 @@ export default function RocketConverter() {
             )}
           </AnimatePresence>
         </div>
-        <p className="text-secondary/30 text-sm mt-4 font-medium tracking-tight">
+        <p className="text-secondary/30 text-xs mt-3 font-bold tracking-tight">
           {sendAmount ? `≈ ${(parseFloat(sendAmount) * 0.73).toFixed(2)} USD` : "0 USD"}
         </p>
       </div>
 
-      {/* TRANSACTION INFO BREAKDOWN */}
-      <div className="relative px-8 py-6 my-[-16px] z-10">
-        <div className="absolute left-12 top-0 bottom-0 w-[2px] border-l-2 border-dotted border-black/[0.08]" />
-        
-        <div className="flex flex-col gap-5 relative">
-          <div className="flex items-center gap-4">
-            <div className="w-8 h-8 rounded-full bg-black/[0.03] flex items-center justify-center z-10">
-              <span className="text-[10px] font-black text-secondary/40">1</span>
-            </div>
-            <div className="flex flex-col leading-tight">
-              <span className="text-[11px] font-bold text-secondary/30 uppercase tracking-wider">Exchange Rate</span>
-              <div className="flex items-center gap-1.5 mt-0.5">
-                <span className="text-sm font-medium text-secondary/60">1 {sendCurrency.code} =</span>
-                <span className="text-sm font-bold text-secondary tracking-tight">
-                  {currentRate} {receiveCurrency.code}
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-8 h-8 rounded-full bg-black/[0.03] flex items-center justify-center z-10">
-              <Info className="w-3.5 h-3.5 text-secondary/40" />
-            </div>
-            <div className="flex flex-col leading-tight">
-              <span className="text-[11px] font-bold text-secondary/30 uppercase tracking-wider">Our Fee</span>
-              <div className="flex items-center gap-1.5 mt-0.5">
-                <span className="text-sm font-bold text-secondary tracking-tight">2 {sendCurrency.code}</span>
-                <span className="text-[11px] font-medium text-secondary/40">(Fixed)</span>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-8 h-8 rounded-full bg-black/[0.03] flex items-center justify-center z-10">
-              <Zap className="w-3.5 h-3.5 text-primary fill-current" />
-            </div>
-            <div className="flex flex-col leading-tight">
-              <span className="text-[11px] font-bold text-secondary/30 uppercase tracking-wider">Delivery Speed</span>
-              <div className="flex items-center gap-1.5 mt-0.5">
-                <span className="text-sm font-black text-primary tracking-tight">Instantly</span>
-              </div>
-            </div>
-          </div>
+      {/* Simplified Live Rate Badge Pill */}
+      <div className="flex justify-center -my-4 relative z-20">
+        <div className="bg-[#E1F2E9] text-[#006B42] border border-[#006B42]/10 text-[9px] font-black uppercase tracking-widest py-1.5 px-4 rounded-full shadow-sm flex items-center gap-1.5">
+          <Zap className="w-3 h-3 fill-current animate-pulse" />
+          <span>1 {sendCurrency.code} = {currentRate} {receiveCurrency.code} • Fee: 0 {sendCurrency.code}</span>
         </div>
       </div>
 
       {/* Lower Section: Receive */}
-      <div className="bg-black/[0.03] backdrop-blur-sm rounded-[32px] pt-8 pb-3 px-3 mt-1" ref={receiveRef}>
-        <div className="px-5">
-          <label className="text-secondary/40 text-xs font-bold uppercase tracking-widest mb-4 block">They receive</label>
-          <div className="flex items-center justify-between h-[50px] mb-10 relative">
-            <div className="text-4xl font-medium text-secondary tracking-tighter w-full">
-              <input 
-                type="number"
-                value={receiveAmount}
-                onChange={(e) => handleReceiveAmountChange(e.target.value)}
-                onFocus={() => setIsSimulating(false)}
-                placeholder="0"
-                className="w-full text-4xl font-medium text-secondary tracking-tighter bg-transparent outline-none border-none p-0 focus:ring-0 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
-              />
-            </div>
-            
-            {/* Custom Receive Dropdown trigger */}
-            <button 
-              type="button"
-              onClick={() => setReceiveDropdownOpen(!receiveDropdownOpen)}
-              className="bg-black/[0.05] backdrop-blur-md text-secondary/80 py-3 px-6 rounded-full font-bold text-lg flex items-center gap-2 shrink-0 ml-4 shadow-none border border-black/[0.03] hover:bg-black/[0.08]"
-            >
-              <img src={receiveCurrency.icon} alt={receiveCurrency.code} className="w-5 h-5 rounded-full object-cover shadow-sm" />
-              {receiveCurrency.code}
-              <ChevronDown className="w-4 h-4 opacity-40 transition-transform duration-200" style={{ transform: receiveDropdownOpen ? "rotate(180deg)" : "rotate(0)" }} />
-            </button>
-
-            {/* Receive Dropdown overlay */}
-            <AnimatePresence>
-              {receiveDropdownOpen && (
-                <motion.div 
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 10 }}
-                  className="absolute right-0 top-[55px] w-64 bg-white/95 backdrop-blur-md border border-black/[0.08] shadow-2xl rounded-2xl z-50 p-2 space-y-1"
-                >
-                  {receiveCurrencies.map((curr) => (
-                    <div 
-                      key={curr.code}
-                      onClick={() => selectReceiveCurrency(curr)}
-                      className={cn(
-                        "flex items-center justify-between p-3 rounded-xl cursor-pointer transition-colors text-sm font-semibold text-left",
-                        receiveCurrency.code === curr.code ? "bg-primary/5 text-primary" : "text-secondary hover:bg-black/[0.02]"
-                      )}
-                    >
-                      <div className="flex items-center gap-3">
-                        <img src={curr.icon} alt={curr.code} className="w-5 h-5 rounded-full object-cover" />
-                        <div className="flex flex-col items-start leading-none">
-                          <span>{curr.code}</span>
-                          <span className="text-[10px] text-secondary/40 font-bold mt-0.5">{curr.name}</span>
-                        </div>
-                      </div>
-                      {receiveCurrency.code === curr.code && <Check className="w-4 h-4 text-primary" />}
-                    </div>
-                  ))}
-                </motion.div>
-              )}
-            </AnimatePresence>
+      <div className="bg-slate-50/70 border border-slate-100 rounded-[24px] p-6 mt-2 relative" ref={receiveRef}>
+        <label className="text-secondary/40 text-[10px] font-black uppercase tracking-widest mb-3 block">They receive</label>
+        <div className="flex items-center justify-between h-[50px] relative">
+          <div className="text-3xl font-black text-secondary tracking-tight w-full">
+            <input 
+              type="number"
+              value={receiveAmount}
+              onChange={(e) => handleReceiveAmountChange(e.target.value)}
+              onFocus={() => setIsSimulating(false)}
+              placeholder="0"
+              className="w-full text-3xl font-black text-secondary tracking-tight bg-transparent outline-none border-none p-0 focus:ring-0 [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+            />
           </div>
-        </div>
+          
+          {/* Custom Receive Dropdown trigger */}
+          <button 
+            type="button"
+            onClick={() => setReceiveDropdownOpen(!receiveDropdownOpen)}
+            className="flex items-center gap-2 bg-white border border-slate-200/60 py-1.5 px-3.5 rounded-full cursor-pointer hover:bg-slate-50 transition-colors shrink-0 ml-4 shadow-sm font-black text-secondary text-sm tracking-tight"
+          >
+            <img src={receiveCurrency.icon} alt={receiveCurrency.code} className="w-5 h-5 rounded-full object-cover shadow-sm" />
+            {receiveCurrency.code}
+            <ChevronDown className="w-3.5 h-3.5 opacity-40 transition-transform duration-200" style={{ transform: receiveDropdownOpen ? "rotate(180deg)" : "rotate(0)" }} />
+          </button>
 
-        {/* Main Action Button */}
-        <button className="w-full bg-secondary text-white py-5 rounded-[32px] font-bold text-xl transition-all shadow-xl shadow-secondary/10 tracking-tight hover:scale-[1.01] active:scale-[0.99]">
-          Get started
-        </button>
+          {/* Receive Dropdown overlay */}
+          <AnimatePresence>
+            {receiveDropdownOpen && (
+              <motion.div 
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 10 }}
+                className="absolute right-0 top-[50px] w-64 bg-white/95 backdrop-blur-md border border-black/[0.08] shadow-2xl rounded-2xl z-50 p-2 space-y-1"
+              >
+                {receiveCurrencies.map((curr) => (
+                  <div 
+                    key={curr.code}
+                    onClick={() => selectReceiveCurrency(curr)}
+                    className={cn(
+                      "flex items-center justify-between p-3 rounded-xl cursor-pointer transition-colors text-sm font-semibold text-left",
+                      receiveCurrency.code === curr.code ? "bg-primary/5 text-primary" : "text-secondary hover:bg-black/[0.02]"
+                    )}
+                  >
+                    <div className="flex items-center gap-3">
+                      <img src={curr.icon} alt={curr.code} className="w-5 h-5 rounded-full object-cover" />
+                      <div className="flex flex-col items-start leading-none">
+                        <span>{curr.code}</span>
+                        <span className="text-[10px] text-secondary/40 font-bold mt-0.5">{curr.name}</span>
+                      </div>
+                    </div>
+                    {receiveCurrency.code === curr.code && <Check className="w-4 h-4 text-primary" />}
+                  </div>
+                ))}
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
       </div>
 
+      {/* Main Action Button */}
+      <button className="w-full bg-secondary text-white py-4 mt-3 rounded-[20px] font-black text-base transition-all shadow-xl shadow-secondary/10 hover:scale-[1.01] active:scale-[0.99]">
+        Get started
+      </button>
     </div>
   );
 }
