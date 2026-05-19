@@ -9,8 +9,8 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "PAL — Transferts d'argent sans frontières vers l'Afrique",
-  description: "Envoyez de l'argent du Canada vers l'Afrique en un clin d'œil. Rapide, sécurisé et transparent.",
+  title: "PAL — Seamless Borderless Money Transfers to Africa",
+  description: "Send money from Canada to Africa in the blink of an eye. Fast, secure, and transparent.",
 };
 
 export default function RootLayout({
@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="fr"
+      lang="en"
       className={`${jakarta.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">{children}</body>

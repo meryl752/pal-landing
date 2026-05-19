@@ -52,7 +52,7 @@ export default function Testimonials() {
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">10 000+</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              heures sauvées chaque année sur les transferts
+              hours saved each year on transfers
             </p>
           </div>
           <div className="flex justify-between items-end">
@@ -113,7 +113,7 @@ export default function Testimonials() {
               "It's a great app, especially for traders doing business in Nigeria. I highly recommend it. It's cool."
             </p>
             <div className="flex items-center gap-2 pt-4 self-end">
-              <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Partenaire</span>
+              <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Partner</span>
               <img src="https://logo.clearbit.com/shopify.com" className="h-6 w-auto object-contain filter grayscale opacity-75" alt="Shopify" />
             </div>
           </div>
@@ -145,7 +145,7 @@ export default function Testimonials() {
               "We used to walk for miles just to send money, but with Pal, you can do it all from home!"
             </p>
             <div className="flex items-center gap-2 pt-4 self-end">
-              <span className="text-[#1b3252]/40 text-xs font-bold uppercase tracking-wider">Technologie</span>
+              <span className="text-[#1b3252]/40 text-xs font-bold uppercase tracking-wider">Technology</span>
               <img src="https://logo.clearbit.com/stripe.com" className="h-6 w-auto object-contain filter grayscale opacity-75" alt="Stripe" />
             </div>
           </div>
@@ -162,7 +162,7 @@ export default function Testimonials() {
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">60%</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              de réduction sur les frais de transaction comparé aux banques traditionnelles
+              reduction in transaction fees compared to traditional banks
             </p>
           </div>
           <div className="flex justify-between items-end">
@@ -184,7 +184,7 @@ export default function Testimonials() {
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">7 500</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              transferts instantanés initiés avec succès chaque jour
+              instant transfers initiated successfully every day
             </p>
           </div>
           <div className="flex justify-between items-end">
@@ -206,7 +206,7 @@ export default function Testimonials() {
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">3x</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              plus rapide que les services classiques pour créditer les wallets
+              faster than traditional services for crediting mobile wallets
             </p>
           </div>
           <div className="flex justify-between items-end">
@@ -226,10 +226,10 @@ export default function Testimonials() {
           className="lg:col-span-1 md:col-span-1 bg-[#eaf6db] text-[#2e4a1a] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
         >
           <div>
-            <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">Zéro</h3>
-            <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">délai</h3>
+            <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">Zero</h3>
+            <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">delay</h3>
             <p className="text-base font-semibold leading-snug opacity-95 max-w-[200px] mt-2">
-              sur le règlement des factures de nos fournisseurs locaux
+              in settling invoices for our local suppliers
             </p>
           </div>
           <div className="flex justify-between items-end">
@@ -287,7 +287,7 @@ export default function Testimonials() {
                 ))}
               </div>
               <div className="flex items-center gap-2 self-end">
-                <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Intégration</span>
+                <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Integration</span>
                 <img src="https://logo.clearbit.com/github.com" className="h-6 w-auto object-contain filter grayscale opacity-75" alt="GitHub" />
               </div>
             </div>
