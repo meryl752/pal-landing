@@ -71,17 +71,68 @@ export default function HowItWorks() {
   return (
     <section id="solutions" ref={containerRef} className="relative h-[400vh] bg-transparent overflow-visible">
       
-      {/* BACKGROUND IMAGE - REMOVED bg-white FROM SECTION */}
-      <div className="fixed inset-0 w-full h-full -z-10 pointer-events-none">
-        <Image 
-          src="/assets/premium_hero_bg.png" 
-          alt="Purple background" 
-          fill 
-          className="object-cover opacity-80"
-          priority
-          sizes="100vw"
+      {/* SILICON VALLEY STYLE HIGH-TECH BACKDROP */}
+      <div className="fixed inset-0 w-full h-full -z-10 pointer-events-none overflow-hidden bg-slate-50/70 backdrop-blur-[1px]">
+        {/* Subtle dot pattern */}
+        <div 
+          className="absolute inset-0 opacity-[0.03]" 
+          style={{ 
+            backgroundImage: "radial-gradient(#000 1.5px, transparent 1.5px)", 
+            backgroundSize: "24px 24px" 
+          }} 
         />
-        <div className="absolute inset-0 bg-white/10 backdrop-blur-[2px]" />
+        
+        {/* Elegant futuristic mesh lines grid */}
+        <div 
+          className="absolute inset-0 opacity-[0.03]" 
+          style={{ 
+            backgroundImage: `
+              linear-gradient(to right, #000 1px, transparent 1px),
+              linear-gradient(to bottom, #000 1px, transparent 1px)
+            `, 
+            backgroundSize: "60px 60px" 
+          }} 
+        />
+
+        {/* Elegant SVG grid overlay with radial fading mask */}
+        <div 
+          className="absolute inset-0 opacity-10" 
+          style={{
+            maskImage: "radial-gradient(circle at center, black 20%, transparent 70%)",
+            WebkitMaskImage: "radial-gradient(circle at center, black 20%, transparent 70%)"
+          }}
+        >
+          <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366f1" strokeWidth="0.5" />
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+
+        {/* BREATHTAKING GLOWING SILICON VALLEY ORBS */}
+        {/* Orb 1: Lavender / Purple - Top Left */}
+        <div 
+          className="absolute top-[10%] left-[5%] w-[45vw] h-[45vw] rounded-full bg-gradient-to-tr from-purple-300/20 via-indigo-300/10 to-transparent blur-[120px] animate-pulse" 
+          style={{ animationDuration: "12s" }} 
+        />
+
+        {/* Orb 2: Emerald / Mint - Center Right */}
+        <div 
+          className="absolute top-[30%] right-[5%] w-[50vw] h-[50vw] rounded-full bg-gradient-to-br from-emerald-300/15 via-teal-300/10 to-transparent blur-[140px] animate-pulse" 
+          style={{ animationDuration: "18s" }} 
+        />
+
+        {/* Orb 3: Blue / Cyan - Bottom Center */}
+        <div 
+          className="absolute bottom-[10%] left-[20%] w-[55vw] h-[55vw] rounded-full bg-gradient-to-tr from-blue-300/20 via-cyan-300/10 to-transparent blur-[130px] animate-pulse" 
+          style={{ animationDuration: "15s" }} 
+        />
+        
+        {/* Ambient lighting overlays */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white via-transparent to-white/95" />
       </div>
 
       {/* Sticky Header */}
