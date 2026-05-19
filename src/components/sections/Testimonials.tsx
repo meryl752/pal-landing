@@ -47,17 +47,17 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#e2f3d6] text-[#1c441b] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f4faf0] text-[#2e572d] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">10 000+</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              hours saved each year on transfers
+              hours saved each year on cross-border merchant transfers
             </p>
           </div>
           <div className="flex justify-between items-end">
-            <span className="font-black text-sm uppercase tracking-wider">Cushman & Wakefield</span>
-            <div className="bg-[#1c441b] text-[#e2f3d6] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
+            <span className="font-black text-sm uppercase tracking-wider">Diop & Fils Wholesale</span>
+            <div className="bg-[#2e572d] text-[#f4faf0] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
               <ArrowUpRight className="w-4 h-4" />
             </div>
           </div>
@@ -69,7 +69,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#d2e5f5] text-[#183c5c] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f2f7fc] text-[#2d5071] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <p className="text-sm md:text-base font-semibold leading-snug tracking-tight mb-4 opacity-90">
@@ -78,10 +78,10 @@ export default function Testimonials() {
           </div>
           <div className="flex justify-between items-end">
             <div>
-              <span className="text-[10px] font-black text-[#183c5c]/40 uppercase tracking-widest block leading-none mb-1">CEO, Wema Group</span>
+              <span className="text-[10px] font-black text-[#2d5071]/40 uppercase tracking-widest block leading-none mb-1">Abidjan Merchant</span>
               <span className="text-lg font-black tracking-tight leading-none">Jean Luc Gbra</span>
             </div>
-            <div className="text-[#183c5c] opacity-60 transform group-hover:translate-x-1 transition-transform">
+            <div className="text-[#2d5071] opacity-60 transform group-hover:translate-x-1 transition-transform">
               <ArrowRight className="w-5 h-5" />
             </div>
           </div>
@@ -93,7 +93,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[32px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer hover:scale-[1.01] transition-transform duration-300 justify-between"
+          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[20px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer transition-colors duration-300 justify-between"
         >
           <div className="w-full md:w-[45%] h-56 md:h-full relative rounded-2xl overflow-hidden shrink-0">
             <img 
@@ -114,7 +114,7 @@ export default function Testimonials() {
             </p>
             <div className="flex items-center gap-2 pt-4 self-end">
               <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Partner</span>
-              <img src="https://logo.clearbit.com/shopify.com" className="h-6 w-auto object-contain filter grayscale opacity-75" alt="Shopify" />
+              <span className="text-slate-800 text-xs font-black uppercase tracking-wider">ShopAfrica</span>
             </div>
           </div>
         </motion.div>
@@ -125,7 +125,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-2 md:col-span-2 bg-[#e6eaf3] text-[#1b3252] rounded-[32px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer hover:scale-[1.01] transition-transform duration-300 justify-between"
+          className="lg:col-span-2 md:col-span-2 bg-[#f4f6fa] text-[#30486c] rounded-[20px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer transition-colors duration-300 justify-between"
         >
           <div className="w-full md:w-[45%] h-56 md:h-full relative rounded-2xl overflow-hidden shrink-0">
             <img 
@@ -141,12 +141,12 @@ export default function Testimonials() {
           </div>
 
           <div className="flex-1 flex flex-col justify-between py-2">
-            <p className="text-[#1b3252] font-medium leading-relaxed text-sm md:text-base">
+            <p className="text-[#30486c] font-medium leading-relaxed text-sm md:text-base">
               "We used to walk for miles just to send money, but with Pal, you can do it all from home!"
             </p>
             <div className="flex items-center gap-2 pt-4 self-end">
-              <span className="text-[#1b3252]/40 text-xs font-bold uppercase tracking-wider">Technology</span>
-              <img src="https://logo.clearbit.com/stripe.com" className="h-6 w-auto object-contain filter grayscale opacity-75" alt="Stripe" />
+              <span className="text-[#30486c]/40 text-xs font-bold uppercase tracking-wider">Technology</span>
+              <span className="text-[#30486c] text-xs font-black uppercase tracking-wider">GlobalTrade</span>
             </div>
           </div>
         </motion.div>
@@ -157,17 +157,17 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#fceaf0] text-[#591a32] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#fdf5f8] text-[#6f2c46] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">60%</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              reduction in transaction fees compared to traditional banks
+              saved on import fees compared to expensive wire transfers
             </p>
           </div>
           <div className="flex justify-between items-end">
-            <span className="font-black text-sm uppercase tracking-wider">InvestPlus</span>
-            <div className="bg-[#591a32] text-[#fceaf0] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
+            <span className="font-black text-sm uppercase tracking-wider">Koffi Electronics</span>
+            <div className="bg-[#6f2c46] text-[#fdf5f8] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
               <ArrowUpRight className="w-4 h-4" />
             </div>
           </div>
@@ -179,17 +179,17 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#fff6be] text-[#403611] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#fffdf2] text-[#594c1e] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">7 500</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              instant transfers initiated successfully every day
+              monthly transfers received by our agricultural suppliers
             </p>
           </div>
           <div className="flex justify-between items-end">
-            <span className="font-black text-sm uppercase tracking-wider">AfroVentures</span>
-            <div className="bg-[#403611] text-[#fff6be] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
+            <span className="font-black text-sm uppercase tracking-wider">Afrimarket Kenya</span>
+            <div className="bg-[#594c1e] text-[#fffdf2] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
               <ArrowUpRight className="w-4 h-4" />
             </div>
           </div>
@@ -201,17 +201,17 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#dcecfc] text-[#1b3252] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f4f9fe] text-[#30486c] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-5xl font-black tracking-tight mb-2">3x</h3>
             <p className="text-base font-semibold leading-snug opacity-90 max-w-[200px]">
-              faster than traditional services for crediting mobile wallets
+              faster crediting mobile wallets for our field agents
             </p>
           </div>
           <div className="flex justify-between items-end">
-            <span className="font-black text-sm uppercase tracking-wider">DevStudio</span>
-            <div className="bg-[#1b3252] text-[#dcecfc] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
+            <span className="font-black text-sm uppercase tracking-wider">Naja Tech Logistics</span>
+            <div className="bg-[#30486c] text-[#f4f9fe] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
               <ArrowUpRight className="w-4 h-4" />
             </div>
           </div>
@@ -223,18 +223,18 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="lg:col-span-1 md:col-span-1 bg-[#eaf6db] text-[#2e4a1a] rounded-[32px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group hover:scale-[1.01] transition-transform duration-300"
+          className="lg:col-span-1 md:col-span-1 bg-[#f6faf1] text-[#3f5f2a] rounded-[20px] p-8 flex flex-col justify-between h-[360px] cursor-pointer group transition-colors duration-300"
         >
           <div>
             <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">Zero</h3>
             <h3 className="text-4xl font-black tracking-tight mb-2 leading-none">delay</h3>
             <p className="text-base font-semibold leading-snug opacity-95 max-w-[200px] mt-2">
-              in settling invoices for our local suppliers
+              when supporting family back home in Yaoundé
             </p>
           </div>
           <div className="flex justify-between items-end">
-            <span className="font-black text-sm uppercase tracking-wider">InvestWest</span>
-            <div className="bg-[#2e4a1a] text-[#eaf6db] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
+            <span className="font-black text-sm uppercase tracking-wider">Diaspora Care Foods</span>
+            <div className="bg-[#3f5f2a] text-[#f6faf1] p-2 rounded-full transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform">
               <ArrowUpRight className="w-4 h-4" />
             </div>
           </div>
@@ -246,7 +246,7 @@ export default function Testimonials() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[32px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer hover:scale-[1.01] transition-transform duration-300 justify-between overflow-hidden"
+          className="lg:col-span-2 md:col-span-2 bg-[#f9fafb] border border-black/[0.04] rounded-[20px] p-8 flex flex-col md:flex-row gap-6 h-auto md:h-[360px] cursor-pointer transition-colors duration-300 justify-between overflow-hidden"
         >
           <div className="w-full md:w-[45%] h-56 md:h-full relative rounded-2xl overflow-hidden shrink-0">
             <img 
@@ -257,7 +257,7 @@ export default function Testimonials() {
             {/* Dark banner badge */}
             <div className="absolute bottom-4 left-4 right-4 bg-[#0a0f1d]/90 backdrop-blur-sm p-3 rounded-xl text-white">
               <p className="text-xs font-black">Charly Alain</p>
-              <p className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">TechCorp CTO</p>
+              <p className="text-[9px] font-bold text-slate-400 uppercase tracking-wider">TechAfrica CTO</p>
             </div>
           </div>
 
@@ -288,7 +288,7 @@ export default function Testimonials() {
               </div>
               <div className="flex items-center gap-2 self-end">
                 <span className="text-slate-400 text-xs font-bold uppercase tracking-wider">Integration</span>
-                <img src="https://logo.clearbit.com/github.com" className="h-6 w-auto object-contain filter grayscale opacity-75" alt="GitHub" />
+                <span className="text-slate-800 text-xs font-black uppercase tracking-wider">TechAfrica</span>
               </div>
             </div>
           </div>
